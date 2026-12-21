@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | HOTEL MARIA</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        .contact-hero {
+            min-height:60vh; display:flex; align-items:center; justify-content:center;
+            text-align:center; color:white; padding:100px 8%;
+            background:linear-gradient(rgba(8,35,42,.65),rgba(8,35,42,.65)),
+            url('https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=2000&q=90') center/cover;
+        }
+        .contact-hero h1 {font:600 clamp(48px,7vw,78px) 'Playfair Display';}
+        .contact-hero p {margin-top:15px; letter-spacing:2px;}
+        .contact-intro {text-align:center; padding:80px 8%;}
+        .contact-intro span {color:#b28c50; letter-spacing:3px; font-size:12px;}
+        .contact-intro h2 {font:600 42px 'Playfair Display'; color:#164653; margin:15px 0;}
+        .contact-intro p {color:#666; line-height:1.9;}
+        .contact-area {display:grid; grid-template-columns:1fr 1.2fr; gap:45px; padding:30px 8% 100px; background:#f7f5ef;}
+        .contact-info {background:#164653; color:white; padding:45px;}
+        .contact-info h2 {font:34px 'Playfair Display'; margin-bottom:15px;}
+        .contact-info>p {line-height:1.8; color:#e1e7e8; margin-bottom:35px;}
+        .contact-detail {margin:25px 0;}
+        .contact-detail h3 {color:#d3a85c; font-size:15px; margin-bottom:8px;}
+        .contact-detail p {line-height:1.8; color:#eee; font-size:14px;}
+        .contact-form {background:white; padding:45px; box-shadow:0 10px 35px rgba(0,0,0,.05);}
+        .contact-form h2 {font:34px 'Playfair Display'; color:#164653; margin-bottom:10px;}
+        .contact-form>p {color:#777; margin-bottom:25px; line-height:1.7;}
+        .form-group {margin-bottom:20px;}
+        .form-group label {display:block; color:#164653; font-size:13px; margin-bottom:8px;}
+        .form-group input,.form-group select,.form-group textarea {
+            width:100%; padding:14px; border:1px solid #ddd; outline:none;
+            font:14px 'Poppins'; background:#fff;
+        }
+        .form-group input:focus,.form-group select:focus,.form-group textarea:focus {border-color:#c5a267;}
+        .form-group textarea {height:140px; resize:vertical;}
+        .contact-submit {border:0; background:#c5a267; color:white; padding:15px 30px; cursor:pointer; font:500 13px 'Poppins'; transition:.3s;}
+        .contact-submit:hover {background:#164653;}
+        .contact-message {display:none; margin-top:20px; padding:15px; background:#e9f3ed; color:#24613d; line-height:1.6;}
+        .contact-map {padding:0 8% 90px; background:#f7f5ef;}
+        .contact-map iframe {width:100%; height:350px; border:0;}
+        @media(max-width:800px){.contact-area{grid-template-columns:1fr}.contact-info,.contact-form{padding:30px}}
+    </style>
+</head>
+<body>
+
+<header class="header">
+    <a href="index.html" class="logo">HOTEL <span>MARIA</span></a>
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="rooms.html">Rooms</a>
+        <a href="facilities.html">Facilities</a>
+        <a href="restaurant.html">Restaurant</a>
+        <a href="cafe.html">Bar & Café</a>
+        <a href="spa.html">Spa & Wellness</a>
+        <a href="events.html">Events</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="contact-hero">
+    <div>
+        <h1>We Would Love to Hear From You</h1>
+        <p>CONTACT HOTEL MARIA · WE ARE HERE TO HELP</p>
+    </div>
+</section>
+
+<section class="contact-intro">
+    <span>GET IN TOUCH</span>
+    <h2>Let's Start a Conversation</h2>
+    <p>Have a question, need assistance or planning your next stay? Our team will be happy to hear from you.</p>
+</section>
+
+<section class="contact-area">
+
+    <div class="contact-info">
+        <h2>Contact Information</h2>
+        <p>Reach out to our team for reservations, questions and special requests. We look forward to assisting you.</p>
+
+        <div class="contact-detail">
+            <h3>OUR LOCATION</h3>
+            <p>Add your hotel address here.</p>
+        </div>
+
+        <div class="contact-detail">
+            <h3>PHONE NUMBER</h3>
+            <p>+213 XX XX XX XX XX</p>
+        </div>
+
+        <div class="contact-detail">
+            <h3>EMAIL ADDRESS</h3>
+            <p>info@hotel-maria.com</p>
+        </div>
+
+        <div class="contact-detail">
+            <h3>WORKING HOURS</h3>
+            <p>Reception: 24 Hours<br>Customer Service: 09:00 AM – 06:00 PM</p>
+        </div>
+    </div>
+
+    <div class="contact-form">
+        <h2>Send Us a Message</h2>
+        <p>Fill in the form below and tell us how we can help you.</p>
+
+        <form id="contactForm">
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="Enter your email address" required>
+            </div>
+
+            <div class="form-group">
+                <label for="subject">Subject</label>
+                <select id="subject" required>
+                    <option value="">Select a subject</option>
+                    <option>Room Reservation</option>
+                    <option>Restaurant Reservation</option>
+                    <option>Spa & Wellness</option>
+                    <option>Events & Celebrations</option>
+                    <option>General Inquiry</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Your Message</label>
+                <textarea id="message" placeholder="Write your message here..." required></textarea>
+            </div>
+
+            <button type="submit" class="contact-submit">SEND MESSAGE →</button>
+            <div class="contact-message" id="contactMessage">
+                Thank you! Your message has been prepared. Please connect this form to an email service to receive messages.
+            </div>
+        </form>
+    </div>
+
+</section>
+
+<section class="contact-map">
+    <iframe
+        src="https://www.google.com/maps?q=Constantine,Algeria&output=embed"
+        loading="lazy"
+        title="Map of Constantine, Algeria">
+    </iframe>
+</section>
+
+<footer class="footer">
+    <div class="footer-content">
+        <h2>HOTEL MARIA</h2>
+        <p>A place where luxury meets unforgettable moments.</p>
+        <p><a href="index.html">Home</a> | <a href="rooms.html">Rooms</a> | <a href="gallery.html">Gallery</a></p>
+    </div>
+    <div class="footer-bottom">© 2026 HOTEL MARIA. All Rights Reserved.</div>
+</footer>
+
+<script>
+    document.getElementById('contactForm').addEventListener('submit', function(event) {
+        event.preventDefault();
+        document.getElementById('contactMessage').style.display = 'block';
+        this.reset();
+    });
+</script>
+
+</body>
+</html>

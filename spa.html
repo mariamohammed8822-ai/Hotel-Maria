@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spa & Wellness | HOTEL MARIA</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        .spa-hero {
+            min-height: 75vh;
+            background: linear-gradient(90deg,rgba(8,35,42,.7),rgba(8,35,42,.1)),
+            url('https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=2000&q=90') center/cover;
+            display:flex; align-items:center; padding:100px 8%; color:white;
+        }
+        .spa-hero h1 {font:600 clamp(45px,7vw,85px) 'Playfair Display'; max-width:700px;}
+        .spa-hero p {max-width:520px; margin:20px 0; line-height:1.9;}
+        .spa-btn {display:inline-block; padding:15px 30px; background:#c5a267; color:#fff; margin-top:15px;}
+        .spa-intro {text-align:center; padding:90px 8%; max-width:1000px; margin:auto;}
+        .spa-intro span,.spa-section-title span {color:#b28c50; letter-spacing:3px; font-size:12px;}
+        .spa-intro h2,.spa-section-title h2 {font:600 42px 'Playfair Display'; color:#164653; margin:15px 0;}
+        .spa-intro p {line-height:2; color:#666;}
+        .spa-services {padding:70px 8%; background:#f7f5ef;}
+        .spa-section-title {text-align:center; margin-bottom:40px;}
+        .spa-grid {display:grid; grid-template-columns:repeat(3,1fr); gap:25px;}
+        .spa-card {height:390px; position:relative; overflow:hidden;}
+        .spa-card img {width:100%; height:100%; object-fit:cover; transition:.5s;}
+        .spa-card:hover img {transform:scale(1.08);}
+        .spa-card div {position:absolute; inset:0; display:flex; flex-direction:column; justify-content:flex-end; padding:25px; color:white; background:linear-gradient(transparent,rgba(0,0,0,.8));}
+        .spa-card h3 {font:26px 'Playfair Display';}
+        .spa-card p {font-size:13px; line-height:1.7; margin-top:8px;}
+        .spa-feature {display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:50px; padding:90px 8%;}
+        .spa-feature img {width:100%; height:480px; object-fit:cover;}
+        .spa-feature h2 {font:600 40px 'Playfair Display'; color:#164653; margin:15px 0;}
+        .spa-feature p {color:#666; line-height:2;}
+        .spa-booking {text-align:center; padding:90px 8%; background:#164653; color:white;}
+        .spa-booking h2 {font:40px 'Playfair Display';}
+        .spa-booking p {margin:15px 0;}
+        @media(max-width:800px){.spa-grid{grid-template-columns:1fr 1fr}.spa-feature{grid-template-columns:1fr}.spa-card{height:330px}}
+        @media(max-width:550px){.spa-grid{grid-template-columns:1fr}}
+    </style>
+</head>
+<body>
+
+<header class="header">
+    <a href="index.html" class="logo">HOTEL <span>MARIA</span></a>
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="rooms.html">Rooms</a>
+        <a href="facilities.html">Facilities</a>
+        <a href="restaurant.html">Restaurant</a>
+        <a href="cafe.html">Bar & Café</a>
+        <a href="spa.html">Spa & Wellness</a>
+        <a href="events.html">Events</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="spa-hero">
+    <div>
+        <h1>Relax, Restore & Reconnect</h1>
+        <p>Discover a peaceful sanctuary dedicated to your wellbeing. Enjoy calming treatments, soothing spaces and moments created just for you.</p>
+        <a href="contact.html" class="spa-btn">BOOK YOUR EXPERIENCE</a>
+    </div>
+</section>
+
+<section class="spa-intro">
+    <span>YOUR PERSONAL SANCTUARY</span>
+    <h2>A World of Calm and Comfort</h2>
+    <p>Step away from everyday life and enter a world of relaxation. At HOTEL MARIA Spa & Wellness, every detail is designed to help you feel refreshed, balanced and renewed.</p>
+</section>
+
+<section class="spa-services">
+    <div class="spa-section-title">
+        <span>DISCOVER OUR TREATMENTS</span>
+        <h2>Wellness Experiences</h2>
+    </div>
+    <div class="spa-grid">
+        <article class="spa-card">
+            <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=900&q=85" alt="Relaxing massage">
+            <div><h3>Relaxing Massage</h3><p>Release tension and enjoy a peaceful moment of complete relaxation.</p></div>
+        </article>
+        <article class="spa-card">
+            <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=85" alt="Facial treatment">
+            <div><h3>Facial Treatments</h3><p>Refresh your skin with gentle and revitalizing facial experiences.</p></div>
+        </article>
+        <article class="spa-card">
+            <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=900&q=85" alt="Spa relaxation">
+            <div><h3>Steam & Sauna</h3><p>Unwind in a soothing atmosphere made for rest and renewal.</p></div>
+        </article>
+        <article class="spa-card">
+            <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=900&q=85" alt="Wellness yoga">
+            <div><h3>Mindful Wellness</h3><p>Find your balance through peaceful wellness activities.</p></div>
+        </article>
+        <article class="spa-card">
+            <img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=900&q=85" alt="Spa treatment">
+            <div><h3>Body Treatments</h3><p>Enjoy restorative treatments designed to leave you refreshed.</p></div>
+        </article>
+        <article class="spa-card">
+            <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=900&q=85" alt="Couple spa">
+            <div><h3>Couple Experiences</h3><p>Share a special moment of relaxation together.</p></div>
+        </article>
+    </div>
+</section>
+
+<section class="spa-feature">
+    <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1200&q=90" alt="Peaceful spa interior">
+    <div>
+        <span>TIME FOR YOURSELF</span>
+        <h2>Every Moment Is a Chance to Feel Better</h2>
+        <p>Whether you are looking for a quiet escape, a refreshing treatment or a special experience with someone you love, our wellness team is here to make your visit memorable.</p>
+        <a href="contact.html" class="spa-btn">CONTACT OUR TEAM</a>
+    </div>
+</section>
+
+<section class="spa-booking">
+    <h2>Your Moment of Relaxation Awaits</h2>
+    <p>Make time for yourself and discover the HOTEL MARIA wellness experience.</p>
+    <a href="contact.html" class="spa-btn">GET IN TOUCH</a>
+</section>
+
+<footer class="footer">
+    <div class="footer-content">
+        <h2>HOTEL MARIA</h2>
+        <p>A place where luxury meets unforgettable moments.</p>
+        <p><a href="index.html">Home</a> | <a href="gallery.html">Gallery</a> | <a href="contact.html">Contact</a></p>
+    </div>
+    <div class="footer-bottom">© 2026 HOTEL MARIA. All Rights Reserved.</div>
+</footer>
+
+</body>
+</html>
